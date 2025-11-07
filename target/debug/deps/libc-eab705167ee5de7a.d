@@ -1,0 +1,12 @@
+/Users/la/Downloads/rustdb/target/debug/deps/libc-eab705167ee5de7a.d: /Users/la/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/libc-0.2.168/src/lib.rs /Users/la/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/libc-0.2.168/src/macros.rs /Users/la/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/libc-0.2.168/src/fixed_width_ints.rs /Users/la/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/libc-0.2.168/src/unix/mod.rs /Users/la/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/libc-0.2.168/src/unix/bsd/mod.rs /Users/la/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/libc-0.2.168/src/unix/bsd/apple/mod.rs /Users/la/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/libc-0.2.168/src/unix/bsd/apple/b64/mod.rs /Users/la/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/libc-0.2.168/src/unix/bsd/apple/b64/aarch64/mod.rs
+
+/Users/la/Downloads/rustdb/target/debug/deps/liblibc-eab705167ee5de7a.rmeta: /Users/la/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/libc-0.2.168/src/lib.rs /Users/la/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/libc-0.2.168/src/macros.rs /Users/la/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/libc-0.2.168/src/fixed_width_ints.rs /Users/la/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/libc-0.2.168/src/unix/mod.rs /Users/la/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/libc-0.2.168/src/unix/bsd/mod.rs /Users/la/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/libc-0.2.168/src/unix/bsd/apple/mod.rs /Users/la/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/libc-0.2.168/src/unix/bsd/apple/b64/mod.rs /Users/la/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/libc-0.2.168/src/unix/bsd/apple/b64/aarch64/mod.rs
+
+/Users/la/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/libc-0.2.168/src/lib.rs:
+/Users/la/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/libc-0.2.168/src/macros.rs:
+/Users/la/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/libc-0.2.168/src/fixed_width_ints.rs:
+/Users/la/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/libc-0.2.168/src/unix/mod.rs:
+/Users/la/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/libc-0.2.168/src/unix/bsd/mod.rs:
+/Users/la/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/libc-0.2.168/src/unix/bsd/apple/mod.rs:
+/Users/la/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/libc-0.2.168/src/unix/bsd/apple/b64/mod.rs:
+/Users/la/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/libc-0.2.168/src/unix/bsd/apple/b64/aarch64/mod.rs:
